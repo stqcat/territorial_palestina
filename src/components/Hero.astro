@@ -2,6 +2,9 @@
 import { Image } from 'astro:assets';
 import poster from '../assets/boycott-poster.jpg';
 
+// Print-ready A2 version, served as a static file from public/.
+const posterPdf = '/materials/cartell-boicot-a2.pdf';
+
 interface Props {
   base: string;
 }
@@ -30,11 +33,13 @@ const { base } = Astro.props;
   </div>
 
   <figure class="poster poster--hero">
-    <Image
-      src={poster}
-      alt="Cartell de la campanya: Contra el genocidi i l'ocupació, boicot Israel i els seus còmplices. Teva, Carrefour i ICL. Palestina lliure"
-      widths={[400, 800, 1200]}
-      sizes="(max-width: 48rem) 90vw, 30rem"
-    />
+    <a href={posterPdf} download="cartell-boicot-a2.pdf">
+      <Image
+        src={poster}
+        alt="Cartell de la campanya: Contra el genocidi i l'ocupació, boicot Israel i els seus còmplices. Teva, Carrefour i ICL. Palestina lliure. Descarrega el cartell en PDF (A2)"
+        widths={[400, 800, 1200]}
+        sizes="(max-width: 48rem) 90vw, 30rem"
+      />
+    </a>
   </figure>
 </section>
