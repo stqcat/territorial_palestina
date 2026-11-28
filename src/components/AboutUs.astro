@@ -8,19 +8,19 @@ const organizations = await getCollection('organizations');
 <section class="page-header">
   <h1>Qui som</h1>
   <p class="lead">
-    Territoris Catalans amb Palestina coordina entitats de solidaritat de tot el
-    territori: assemblees locals, sindicats, col·lectius d'estudiants i grups de
-    barri que ja treballaven cadascun al seu territori.
+    Territoris Catalans amb Palestina coordina col·lectius de solidaritat de tot
+    el territori: assemblees locals, sindicats, col·lectius d'estudiants i grups
+    de barri que ja treballaven cadascun al seu territori.
   </p>
   <p>
-    La coordinadora no substitueix cap entitat. Serveix per decidir campanyes
+    La coordinadora no substitueix cap col·lectiu. Serveix per decidir campanyes
     conjuntes, compartir materials i arribar allà on una sola organització no
     arriba.
   </p>
 </section>
 
 <section class="entities">
-  <h2>Entitats que hi participen</h2>
+  <h2>Col·lectius que hi participen</h2>
   <ul class="entities__list">
     {organizations.map((org) => {
       const Box = org.data.url ? 'a' : 'div';
@@ -47,7 +47,7 @@ const organizations = await getCollection('organizations');
     })}
   </ul>
   <p class="entities__join">
-    La teva entitat també s'hi vol adherir? Escriu-nos a
+    El teu col·lectiu també s'hi vol adherir? Escriu-nos a
     <a href="mailto:territorial-palestina@proton.me">
       territorial-palestina@proton.me
     </a>{' '}
