@@ -16,4 +16,6 @@ sources:
 
 Teva Pharmaceutical Industries té la seu a Israel i és una de les empreses emblemàtiques de la seva economia. El moviment BDS la inclou entre les empreses objecte de boicot de consum.
 
+La campanya estatal [Teva? No, gràcies](https://tevanogracias.com/) recull els arguments del boicot i què hi pot fer cadascú: pacients, farmàcies i personal sanitari.
+
 **Important:** no deixis mai un tractament mèdic. Si vols evitar aquesta marca, consulta el teu metge o la farmàcia per saber quines alternatives equivalents hi ha.
