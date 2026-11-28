@@ -19,3 +19,5 @@ sources:
 ICL explota recursos minerals del mar Mort i comercialitza fertilitzants i productes químics arreu del món. Les campanyes de solidaritat amb Palestina l'assenyalen per l'explotació de recursos en territoris ocupats.
 
 ICL també forma part de la cadena de producció del fòsfor blanc: a través de la seva filial nord-americana ha subministrat aquest material a l'exèrcit dels Estats Units per fabricar munició. El fòsfor blanc provoca cremades profundes i irreversibles, i l'exèrcit israelià l'ha utilitzat a Gaza i al Líban, un ús que en zones habitades constitueix un crim de guerra.
+
+A Catalunya, la campanya [Boicot ICL](https://boicoticl.org/) reclama que l'empresa marxi del Bages i que es reparin els danys de la mina. El documental [Sal a la ferida](https://blogs.sindominio.net/salalaferidadocu/el-documental/) explica l'impacte d'ICL Iberia a la conca del Llobregat i els seus vincles amb Israel.
