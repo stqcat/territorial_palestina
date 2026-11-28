@@ -6,51 +6,51 @@ const organizations = await getCollection('organizations');
 ---
 
 <section class="page-header">
-	<h1>Qui som</h1>
-	<p class="lead">
-		Territoris Catalans amb Palestina coordina entitats de solidaritat de tot el
-		territori: assemblees locals, sindicats, col·lectius d'estudiants i grups de
-		barri que ja treballaven cadascun al seu territori.
-	</p>
-	<p>
-		La coordinadora no substitueix cap entitat. Serveix per decidir campanyes
-		conjuntes, compartir materials i arribar allà on una sola organització no
-		arriba.
-	</p>
+  <h1>Qui som</h1>
+  <p class="lead">
+    Territoris Catalans amb Palestina coordina entitats de solidaritat de tot el
+    territori: assemblees locals, sindicats, col·lectius d'estudiants i grups de
+    barri que ja treballaven cadascun al seu territori.
+  </p>
+  <p>
+    La coordinadora no substitueix cap entitat. Serveix per decidir campanyes
+    conjuntes, compartir materials i arribar allà on una sola organització no
+    arriba.
+  </p>
 </section>
 
 <section class="entities">
-	<h2>Entitats que hi participen</h2>
-	<ul class="entities__list">
-		{organizations.map((org) => {
-			const Box = org.data.url ? 'a' : 'div';
-			const link = org.data.url
-				? { href: org.data.url, target: '_blank', rel: 'noopener' }
-				: {};
+  <h2>Entitats que hi participen</h2>
+  <ul class="entities__list">
+    {organizations.map((org) => {
+      const Box = org.data.url ? 'a' : 'div';
+      const link = org.data.url
+        ? { href: org.data.url, target: '_blank', rel: 'noopener' }
+        : {};
 
-			return (
-				<li class="entity">
-					<Box class="entity__box" {...link}>
-						{org.data.logo && (
-							<Image
-								class="entity__logo"
-								src={org.data.logo}
-								alt=""
-								widths={[200, 400]}
-								sizes="200px"
-							/>
-						)}
-						<span class="entity__name">{org.data.name}</span>
-					</Box>
-				</li>
-			);
-		})}
-	</ul>
-	<p class="entities__join">
-		La teva entitat també s'hi vol adherir? Escriu-nos a
-		<a href="mailto:territorial-palestina@proton.me">
-			territorial-palestina@proton.me
-		</a>{' '}
-		i us hi afegirem.
-	</p>
+      return (
+        <li class="entity">
+          <Box class="entity__box" {...link}>
+            {org.data.logo && (
+              <Image
+                class="entity__logo"
+                src={org.data.logo}
+                alt=""
+                widths={[200, 400]}
+                sizes="200px"
+              />
+            )}
+            <span class="entity__name">{org.data.name}</span>
+          </Box>
+        </li>
+      );
+    })}
+  </ul>
+  <p class="entities__join">
+    La teva entitat també s'hi vol adherir? Escriu-nos a
+    <a href="mailto:territorial-palestina@proton.me">
+      territorial-palestina@proton.me
+    </a>{' '}
+    i us hi afegirem.
+  </p>
 </section>

@@ -2,22 +2,22 @@
 *,
 *::before,
 *::after {
-	box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-	margin: 0;
-	-webkit-text-size-adjust: 100%;
+  margin: 0;
+  -webkit-text-size-adjust: 100%;
 }
 
 img {
-	display: block;
-	max-width: 100%;
-	height: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 a {
-	color: inherit;
+  color: inherit;
 }
 
 h1,
@@ -26,33 +26,33 @@ h3,
 p,
 figure,
 blockquote {
-	margin: 0;
+  margin: 0;
 }
 
 ul,
 ol {
-	margin: 0;
-	padding: 0;
-	list-style: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .brand__body ul,
 .brand__alternatives ul,
 .brand__sources ul {
-	list-style: disc;
-	padding-left: 1.25em;
+  list-style: disc;
+  padding-left: 1.25em;
 }
 
 :focus-visible {
-	outline: 3px solid currentColor;
-	outline-offset: 2px;
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-	*,
-	*::before,
-	*::after {
-		animation-duration: 0.01ms !important;
-		transition-duration: 0.01ms !important;
-	}
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

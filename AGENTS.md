@@ -33,7 +33,7 @@ Two collections, defined in `src/content.config.ts`:
 
 ## Styles
 
-Plain global CSS — no Tailwind, no scoped `<style>` blocks. `src/styles/base.css` is a reset only and holds no aesthetic decisions; the whole design system lives in `src/styles/label.css`, with colour and type tokens on `:root` (`--ink`, `--paper`, `--coral`, `--yellow`, `--grey`, `--border`, `--title`, `--text`). Use the tokens rather than literal values. Classes are BEM (`.header__logo`, `.brand__body`, `.action--quiet`). Indent with tabs.
+Plain global CSS — no Tailwind, no scoped `<style>` blocks. `src/styles/base.css` is a reset only and holds no aesthetic decisions; the whole design system lives in `src/styles/label.css`, with colour and type tokens on `:root` (`--ink`, `--paper`, `--coral`, `--yellow`, `--grey`, `--border`, `--title`, `--text`). Use the tokens rather than literal values. Classes are BEM (`.header__logo`, `.brand__body`, `.action--quiet`). Indent with two spaces.
 
 Images go through `astro:assets` `<Image>` with explicit `widths` and `sizes`. Fonts are self-hosted via fontsource, not loaded from a CDN.
 

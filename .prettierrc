@@ -1,15 +1,19 @@
 {
-	"useTabs": true,
-	"singleQuote": true,
-	"plugins": ["prettier-plugin-astro"],
-	"overrides": [
-		{
-			"files": "*.astro",
-			"options": { "parser": "astro" }
-		},
-		{
-			"files": ["*.json", "*.md"],
-			"options": { "useTabs": false, "proseWrap": "never" }
-		}
-	]
+  "useTabs": false,
+  "singleQuote": true,
+  "plugins": ["prettier-plugin-astro"],
+  "overrides": [
+    {
+      "files": "*.astro",
+      "options": {
+        "parser": "astro"
+      }
+    },
+    {
+      "files": ["*.json", "*.md"],
+      "options": {
+        "proseWrap": "never"
+      }
+    }
+  ]
 }
