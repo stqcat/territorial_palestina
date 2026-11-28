@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
-import poster from '../assets/boycott-poster.jpg';
+import poster from '../assets/boycott-poster-full.jpg';
 
 // Print-ready A2 version, served as a static file from public/.
 const posterPdf = '/materials/cartell-boicot-a2.pdf';
@@ -30,7 +30,7 @@ const entries = await Promise.all(
   <a href={posterPdf} download="cartell-boicot-a2.pdf">
     <Image
       src={poster}
-      alt="Cartell de la campanya: Contra el genocidi i l'ocupació, boicot Israel i els seus còmplices. Teva, Carrefour i ICL. Palestina lliure"
+      alt="Cartell de la campanya: Contra el genocidi i l'ocupació, boicot Israel i els seus còmplices. Teva, Carrefour i ICL. Palestina lliure. Teva, Carrefour i ICL són tres multinacionals dedicades, respectivament, a la fabricació de medicaments genèrics, a les grans superfícies comercials i a l'extracció de sal i potassa. Donen suport i col·laboren amb l'ocupació i el genocidi a Palestina, i mantenen negocis tant privats com amb l'administració pública del territori català. Informa't a territorisambpalestina.cat"
       widths={[400, 800, 1200]}
       sizes="(max-width: 48rem) 90vw, 30rem"
     />
