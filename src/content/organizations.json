@@ -15,10 +15,6 @@
     "url": "https://www.instagram.com/suport_palestina_bm_vo/"
   },
   {
-    "id": "bds-maresme",
-    "name": "BDS Maresme"
-  },
-  {
     "id": "cerdanyola-amb-palestina",
     "name": "Cerdanyola amb Palestina",
     "url": "https://www.instagram.com/cerdanyolaambpalestina/",
@@ -38,8 +34,20 @@
     "url": "https://www.instagram.com/comitepalestina.sants/"
   },
   {
+    "id": "comite-en-solidaritat-amb-palestina-de-lleida",
+    "name": "Comitè en Solidaritat amb Palestina de Lleida",
+    "url": "https://www.instagram.com/lleida.palestina/",
+    "logo": "../assets/logos/comite-en-solidaritat-amb-palestina-de-lleida.jpg"
+  },
+  {
     "id": "free-palestina-sant-andreu",
     "name": "Free Palestina Sant Andreu (Harmonia i Iaioflautas)"
+  },
+  {
+    "id": "grup-de-solidaritat-amb-palestina-d-osona",
+    "name": "Grup de Solidaritat amb Palestina d'Osona",
+    "url": "https://www.instagram.com/solidaritat_palestina_osona/",
+    "logo": "../assets/logos/grup-de-solidaritat-amb-palestina-d-osona.png"
   },
   {
     "id": "la-floresta-contra-fronteres",
@@ -50,13 +58,20 @@
   {
     "id": "la-seu-per-palestina",
     "name": "La Seu per Palestina",
-    "url": "https://www.instagram.com/laseu_perpalestina/"
+    "url": "https://www.instagram.com/laseu_perpalestina/",
+    "logo": "../assets/logos/la-seu-per-palestina.png"
   },
   {
     "id": "lhospitalet-amb-el-poble-palesti",
     "name": "L'Hospitalet amb el Poble Palestí",
     "url": "https://www.instagram.com/lhambpalestina/",
     "logo": "../assets/logos/lhospitalet-amb-el-poble-palesti.png"
+  },
+  {
+    "id": "maresme-amb-palestina",
+    "name": "Maresme amb Palestina",
+    "url": "https://www.instagram.com/maresmeambpalestina/",
+    "logo": "../assets/logos/maresme-amb-palestina.png"
   },
   {
     "id": "moianes-amb-palestina",
@@ -75,12 +90,14 @@
   {
     "id": "pla-de-l-estany-amb-palestina",
     "name": "Pla de l'Estany amb Palestina",
-    "url": "https://www.instagram.com/pladelestanyambpalestina/"
+    "url": "https://www.instagram.com/pladelestanyambpalestina/",
+    "logo": "../assets/logos/pla-de-l-estany-amb-palestina.jpg"
   },
   {
     "id": "sant-cugat-amb-palestina",
     "name": "Sant Cugat amb Palestina",
-    "url": "https://www.instagram.com/santcugatpalestina/"
+    "url": "https://www.instagram.com/santcugatpalestina/",
+    "logo": "../assets/logos/sant-cugat-amb-palestina.png"
   },
   {
     "id": "solsones-amb-palestina",
@@ -90,6 +107,17 @@
     "id": "terrassa-amb-palestina",
     "name": "Terrassa amb Palestina",
     "url": "https://www.instagram.com/terrassaambpalestina/"
+  },
+  {
+    "id": "terres-de-l-ebre-amb-palestina",
+    "name": "Terres de l'Ebre amb Palestina",
+    "url": "https://www.instagram.com/teambpalestina/",
+    "logo": "../assets/logos/terres-de-l-ebre-amb-palestina.jpg"
+  },
+  {
+    "id": "xarxa-palestina-de-ripollet",
+    "name": "Xarxa Palestina de Ripollet",
+    "logo": "../assets/logos/xarxa-palestina-de-ripollet.png"
   },
   {
     "id": "boicot-icl",
