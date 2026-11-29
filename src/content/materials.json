@@ -58,5 +58,25 @@
     "format": "PDF · A4, 5 adhesius",
     "preview": "../assets/materials/adhesius-carrefour-genocide.png",
     "order": 6
+  },
+  {
+    "id": "materials-teva-no-gracies",
+    "name": "Materials de Teva? No, gràcies",
+    "kind": "campaign",
+    "description": "Cartells, fulls de mà i adhesius de la campanya estatal de boicot a Teva, per descarregar del seu web.",
+    "link": "https://tevanogracias.com/materiales",
+    "format": "tevanogracias.com",
+    "preview": "../assets/materials/materials-teva-no-gracies.jpg",
+    "order": 7
+  },
+  {
+    "id": "materials-boicot-icl",
+    "name": "Materials de Boicot ICL",
+    "kind": "campaign",
+    "description": "Cartells i tríptic de la campanya contra ICL i el seu contracte amb FGC, per descarregar del seu web.",
+    "link": "https://boicoticl.org/fgc/",
+    "format": "boicoticl.org",
+    "preview": "../assets/materials/materials-boicot-icl.jpg",
+    "order": 8
   }
 ]

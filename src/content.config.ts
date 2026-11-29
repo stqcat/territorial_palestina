@@ -33,17 +33,23 @@ const organizations = defineCollection({
 const materials = defineCollection({
   loader: file('./src/content/materials.json'),
   schema: ({ image }) =>
-    z.object({
-      name: z.string(),
-      kind: z.enum(['poster', 'leaflet', 'stickers', 'banner']),
-      description: z.string(),
-      // Served as a static file from public/, so the download URL is stable.
-      file: z.string().startsWith('/materials/'),
-      // Shown next to the download link, e.g. "PDF · A2".
-      format: z.string(),
-      preview: image(),
-      order: z.number(),
-    }),
+    z
+      .object({
+        name: z.string(),
+        kind: z.enum(['poster', 'leaflet', 'stickers', 'banner', 'campaign']),
+        description: z.string(),
+        // Served as a static file from public/, so the download URL is stable.
+        file: z.string().startsWith('/materials/').optional(),
+        // Another campaign's materials page, used instead of a file.
+        link: z.string().url().optional(),
+        // Shown next to the download link, e.g. "PDF · A2" or the site's name.
+        format: z.string(),
+        preview: image(),
+        order: z.number(),
+      })
+      .refine((data) => Boolean(data.file) !== Boolean(data.link), {
+        message: 'A material needs either a file or a link, not both',
+      }),
 });
 
 export const collections = { brands, organizations, materials };

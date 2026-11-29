@@ -11,9 +11,14 @@ const kinds = {
   leaflet: 'Full de mà',
   stickers: 'Adhesius',
   banner: 'Pancarta',
+  campaign: 'Altres campanyes',
 };
 
-const fileName = (path: string) => path.split('/').pop();
+// A file downloads; a link to another campaign's site opens in a new tab.
+const linkProps = (data: { file?: string; link?: string }) =>
+  data.file
+    ? { href: data.file, download: data.file.split('/').pop() }
+    : { href: data.link, target: '_blank', rel: 'noopener' };
 ---
 
 <section class="page-header">
@@ -27,11 +32,7 @@ const fileName = (path: string) => path.split('/').pop();
 <ul class="materials">
   {materials.map((material) => (
     <li class="material" id={material.id}>
-      <a
-        class="material__preview"
-        href={material.data.file}
-        download={fileName(material.data.file)}
-      >
+      <a class="material__preview" {...linkProps(material.data)}>
         <Image
           src={material.data.preview}
           alt=""
@@ -42,12 +43,9 @@ const fileName = (path: string) => path.split('/').pop();
       <p class="material__kind">{kinds[material.data.kind]}</p>
       <h2 class="material__name">{material.data.name}</h2>
       <p class="material__description">{material.data.description}</p>
-      <a
-        class="material__download"
-        href={material.data.file}
-        download={fileName(material.data.file)}
-      >
-        Descarrega <span class="material__format">{material.data.format}</span>
+      <a class="material__download" {...linkProps(material.data)}>
+        {material.data.file ? 'Descarrega' : 'Visita'}{' '}
+        <span class="material__format">{material.data.format}</span>
       </a>
     </li>
   ))}
