@@ -10,6 +10,16 @@
     "order": 1
   },
   {
+    "id": "full-de-ma-no-regalis-genocidi",
+    "name": "Aquest Nadal no regalis genocidi",
+    "kind": "leaflet",
+    "description": "Full de mà de la campanya de Nadal: què és el boicot i per què Amazon, Carrefour, HP, Dior i Ahava, amb alternatives per consumir de manera responsable.",
+    "file": "/materials/full-de-ma-no-regalis-genocidi-a4.pdf",
+    "format": "PDF · A4, dos per full, dues cares",
+    "preview": "../assets/materials/full-de-ma-no-regalis-genocidi.png",
+    "order": 2
+  },
+  {
     "id": "cartell-boicot-airbnb",
     "name": "Aquest estiu no compris genocidi",
     "kind": "poster",
@@ -17,7 +27,7 @@
     "file": "/materials/cartell-boicot-airbnb-a4.pdf",
     "format": "PDF · A4, dos per full, dues cares",
     "preview": "../assets/materials/cartell-boicot-airbnb.png",
-    "order": 2
+    "order": 3
   },
   {
     "id": "full-de-ma-el-boicot-funciona",
@@ -27,7 +37,7 @@
     "file": "/materials/full-de-ma-el-boicot-funciona-a4.pdf",
     "format": "PDF · A4, dues cares",
     "preview": "../assets/materials/full-de-ma-el-boicot-funciona.png",
-    "order": 3
+    "order": 4
   },
   {
     "id": "adhesius-zionists-not-welcome",
@@ -37,7 +47,7 @@
     "file": "/materials/adhesius-zionists-not-welcome-a4.pdf",
     "format": "PDF · A4, 16 adhesius",
     "preview": "../assets/materials/adhesius-zionists-not-welcome.png",
-    "order": 4
+    "order": 5
   },
   {
     "id": "adhesius-carrefour-genocide",
@@ -47,6 +57,6 @@
     "file": "/materials/adhesius-carrefour-genocide-a4.pdf",
     "format": "PDF · A4, 5 adhesius",
     "preview": "../assets/materials/adhesius-carrefour-genocide.png",
-    "order": 5
+    "order": 6
   }
 ]
