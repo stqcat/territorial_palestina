@@ -5,6 +5,10 @@ sector: Indústria farmacèutica
 summary: Multinacional farmacèutica israeliana, principal productora mundial de medicaments genèrics.
 alternatives:
   - Genèrics d'altres laboratoris, sempre amb el consell del metge o del farmacèutic
+campaign:
+  name: Teva? No, gràcies
+  url: https://tevanogracias.com/
+  logo: ../../assets/campaigns/teva-no-gracies.png
 sources:
   - title: El Salto — Teva, la farmacéutica israelí que apoya el genocidio y la ocupación
     url: https://www.elsaltodiario.com/ocupacion-israeli/teva-empresa-israeli-acusada-hacer-experimentos-palestinos-se-enfrenta-un-medico-andaluz

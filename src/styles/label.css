@@ -494,6 +494,41 @@ h2 {
   padding: 1.25rem;
 }
 
+/* A campaign logo sits in the space to the right of the text */
+.brand__main {
+  display: grid;
+  align-items: start;
+}
+
+@media (min-width: 52rem) {
+  .brand__main {
+    grid-template-columns: minmax(0, 38rem) 1fr;
+  }
+}
+
+.brand__campaign {
+  display: block;
+  justify-self: center;
+  width: 12rem;
+  max-width: 100%;
+  padding: 0 1.25rem 1.25rem;
+}
+
+@media (min-width: 52rem) {
+  .brand__campaign {
+    padding-top: 1.25rem;
+  }
+}
+
+.brand__campaign img {
+  width: 100%;
+  height: auto;
+}
+
+.brand__campaign:hover {
+  opacity: 0.8;
+}
+
 .brand__body p + p,
 .brand__body blockquote {
   margin-top: 0.875rem;

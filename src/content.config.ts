@@ -3,16 +3,21 @@ import { file, glob } from 'astro/loaders';
 
 const brands = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/brands' }),
-  schema: z.object({
-    name: z.string(),
-    order: z.number(),
-    sector: z.string(),
-    summary: z.string(),
-    alternatives: z.array(z.string()).default([]),
-    sources: z
-      .array(z.object({ title: z.string(), url: z.string().url() }))
-      .default([]),
-  }),
+  schema: ({ image }) =>
+    z.object({
+      name: z.string(),
+      order: z.number(),
+      sector: z.string(),
+      summary: z.string(),
+      alternatives: z.array(z.string()).default([]),
+      sources: z
+        .array(z.object({ title: z.string(), url: z.string().url() }))
+        .default([]),
+      // A dedicated boycott campaign, shown as a linked logo beside the text.
+      campaign: z
+        .object({ name: z.string(), url: z.string().url(), logo: image() })
+        .optional(),
+    }),
 });
 
 const organizations = defineCollection({

@@ -60,8 +60,26 @@ const entries = await Promise.all(
 
       <p class="brand__summary">{brand.data.summary}</p>
 
-      <div class="brand__body">
-        <Content />
+      <div class="brand__main">
+        <div class="brand__body">
+          <Content />
+        </div>
+
+        {brand.data.campaign && (
+          <a
+            class="brand__campaign"
+            href={brand.data.campaign.url}
+            target="_blank"
+            rel="noopener"
+          >
+            <Image
+              src={brand.data.campaign.logo}
+              alt={`Campanya ${brand.data.campaign.name}`}
+              widths={[200, 400]}
+              sizes="12rem"
+            />
+          </a>
+        )}
       </div>
 
       {brand.data.alternatives.length > 0 && (
