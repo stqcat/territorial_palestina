@@ -5,6 +5,10 @@ sector: Mineria i fertilitzants
 summary: Israel Chemicals Ltd, empresa israeliana d'extracció de minerals i producció de fertilitzants.
 alternatives:
   - Fertilitzants de proveïdors no vinculats a ICL
+campaign:
+  name: Boicot ICL
+  url: https://boicoticl.org/
+  logo: ../../assets/logos/boicot-icl.png
 sources:
   - title: Who Profits — ICL Group Ltd.
     url: https://www.whoprofits.org/companies/company/6592
